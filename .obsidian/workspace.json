@@ -1,0 +1,257 @@
+{
+  "main": {
+    "id": "c410093b1bce5555",
+    "type": "split",
+    "children": [
+      {
+        "id": "f7615593ad8470c8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "54415993e11a2650",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "e820b4f172277d3c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Algyss.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Algyss"
+            }
+          },
+          {
+            "id": "90be1863915e5616",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Old World.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Old World"
+            }
+          },
+          {
+            "id": "14267f850447e203",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Verkys.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Verkys"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6085f9f40df14781",
+    "type": "split",
+    "children": [
+      {
+        "id": "ed976f72b08e2c19",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e5593198530d033b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "851f0d6408e50a12",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "243ee09c9cb5986d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "633a78e2c9e81fdb",
+    "type": "split",
+    "children": [
+      {
+        "id": "edf5166fd3972b90",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7e7814ed3fb983a6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Algyss.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "dfe6397dd7ea9d74",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "c0800d375759257e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0a8806ff46481dc0",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b158c5425667f8af",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Korcim Island.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e5593198530d033b",
+  "lastOpenFiles": [
+    "Verkys.md",
+    "Untitled",
+    "Temporma.md",
+    "Old World.md",
+    "Yehm Thagh-Dii.md",
+    "Stormrider Rock.md",
+    "Start.md",
+    "Nendra's Rest.md",
+    "Lunaris.md",
+    "Korcim Island.md",
+    "Hungry Sea.md",
+    "Fractured States.md",
+    "Ostermii.md",
+    "The Author.md",
+    "Barrier Seas.md",
+    "Seas of Algyss.md",
+    "Algyss.md",
+    "Ironworks Isle.md",
+    "Balurk's Folly.md",
+    "Vroskint Isle.md",
+    "Pulkarn Island.md",
+    "Golyhr Island.md",
+    "Fractured Seas.md",
+    "Firtasi Isle.md",
+    "Duthark Island.md",
+    "Chiarkos Island.md"
+  ]
+}

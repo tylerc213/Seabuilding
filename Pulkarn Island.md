@@ -1,0 +1,1 @@
+Pulkarn is an island close to the [[Clans of Urhzin]]. Pulkarn features a wide variety of flora and fauna, and has so far remained untamed. The increased flora and fauna are due to the island, Pulkarn, which is actually a giant primordial sea turtle.

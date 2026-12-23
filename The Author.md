@@ -1,0 +1,1 @@
+Formerly known as Allistair Frumpkins, The Author is the Mysterious leader of the [[Hidden Cult]].

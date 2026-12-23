@@ -1,0 +1,13 @@
+Previous archwizard of [[Temporma]], now the herald of the [[Timelost]].
+
+Verkys was the archwizard of [[Temporma]], and a renowned wizard of the Chronurgy tradition. He used all of his knowledge and connections to further the field of Chronurgy, all in search of answers to some of the burning questions that had popped up. Around the seas, several ruins of unknown nature had been unearthed. Curiously, despite being found on island hundreds of miles apart, these ruins appeared nearly identical, as if they were created by the same unknown society. However, there is no known reason for why this is. Verkys sought to answer this with Chronurgy, peering backwards in time to scry the answer to this riddle.
+
+However, there was an unknown complication. Though able to peer back far into the past, Verkys's divinations seemed to run into a wall. Past a point, they could no longer stretch back through history. This unknown barrier made no sense, creating the mystery that Verkys seeks to solve with his research.
+
+Verkys would eventually find the answer to his question, but this knowledge would break him. He discovered that [[Algyss]] was in fact the stitched-together corpse of the [[Old World]], one remade by a mysterious eldritch entity ([[Yehm Thagh-Dii]]) into [[Algyss]]. Through this discovery, he realized that Algyss was simply a puppet, one whose strings was controlled by this mysterious being. He sought to free [[Temporma]] from this being's control through the only way he knew how: Chronurgy.
+
+Verkys thought that if he could remove [[Temporma]] from the present day, and instead move it into the time of the [[Old World]], then he could escape the eldritch being's control. More than a little beyond his senses, Verkys delved into his research. He eventually developed the ritual to split Temporma from the current time stream, and move it back to the time of the [[Old World]].
+
+However, the ritual would not go as planned. [[Yehm Thagh-Dii]]'s reach was not limited by time, and when Verkys split Temporma from the current timeline, [[Yehm Thagh-Dii]] kept it there, finding the irony funny. [[Yehm Thagh-Dii]] then altered the residents of [[Temporma]] for his own amusement, twisting each settlement into some warped mockery of what they were. The worst was the capital, whose residents wewre twisted into the [[Timelost]].
+
+Verkys's fate was to be the worst, with him being the herald of the [[Timelost]]. His fate was sealed to be only one who could hold back the [[Timelost]], until he himself succumbed to his [[Timelost]] corruption and let them run free across [[Temporma]] during the final hour.

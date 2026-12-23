@@ -1,0 +1,1 @@
+A rather large crater on [[Balurk's Folly]], largely thanks to the (lack of) safety on [[Balurk]]'s part.

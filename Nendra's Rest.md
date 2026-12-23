@@ -1,0 +1,3 @@
+Nendra's Rest is an island in the [[Fractured Seas]] infamous for it's collection of necromancers and other practitioners of dark magics. Long ago, a powerful necromancer named [[Nendra]] died on the island. However, [[Nendra]]'s power did not disappear with her death, but instead remained on the island. This remnant power caused any corpse on the island to slowly be reanimated into a mindless undead. Necromancers have taken advantage of this phenomenon, advancing both their personal power and arcane knowledge.
+
+Due to their focus on necromancy and undead, Nendra's Rest has a negative relationship with the [[Clans of Urhzin]], who value life and a peaceful rest for those that die.

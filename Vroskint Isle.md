@@ -1,0 +1,3 @@
+Vroskint is an island perpetually shrouded in mist. This natural phenomenon keeps the whole island dim during the daytime, and pitch black at night. This has caused Vroskint to develop an incredibly unique  nocturnal ecosystem. The unique flora and fauna found here are of special interest to other, especially [[Chiarkos Island]].
+
+However, the persistent mist, combined with the jagged rocks making up most of Vroskint's coast, make navigating to Vroskint extremely perilous. Still, the demand for Vroskint's unique exports causes many merchants to brave the misty waters.

@@ -1,0 +1,1 @@
+The world that existed before [[Algyss]], was remade by [[Yehm Thagh-Dii]] for his entertainment.

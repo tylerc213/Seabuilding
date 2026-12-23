@@ -1,0 +1,1 @@
+One of [[The Twins]], Lunaris is focused on the dusk and the night. Has a rivalry with [[Solaris]].

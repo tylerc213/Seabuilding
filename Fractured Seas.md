@@ -1,0 +1,1 @@
+The Fractured Seas contain all the [[Fractured States]]. The Fractured Seas are the lifeblood of the [[Seas of Algyss]], being the most used sea for sailing. The Fractures Seas surround the [[Hungry Sea]].

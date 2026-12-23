@@ -1,0 +1,1 @@
+Korcim Island is officially known as a free republic of independent thinkers. It is unofficially known as a pirate haven. Korcim's lax piracy laws and unwillingness to cooperate with other [[Fractured States]] to extradite known pirates has led pirates to gather on Korcim. Over the years, this has led to Korcim being known as 

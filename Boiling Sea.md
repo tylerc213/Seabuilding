@@ -1,0 +1,1 @@
+The Boiling Sea exists in between the [[Outer Sea]] and [[Barrier Seas]]. Its most notable feature, which his also the one it's named after, is that the Boiling Sea is perpetually hot. It is not quite boiling, but the heat is enough to scald anyone in the sea and quickly destroy any unprepared ship.

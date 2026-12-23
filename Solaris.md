@@ -1,0 +1,1 @@
+One of [[The Twins]], Solaris is focused on the dawn and the daytime. Has a rivalry with [[Lunaris]].

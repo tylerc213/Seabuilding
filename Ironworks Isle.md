@@ -1,0 +1,3 @@
+Ironworks Isle features a enormous mountain as its main feature. This mountain features a high density of valuable metals, which the residents of the island (mainly dwarves) have taken advantage of. As a result, Ironworks has become known for their rare metals and master blacksmiths. Ironworks is also known for rarely producing the same armament twice, as the smiths value variety extremely highly, and they tend to randomly alloy whatever metals are at hand.
+
+Ironworks Isle has developed a slight rivalry with the martial branch of the [[Luminous Empire]]. While both have been known for their talented blacksmiths, Ironworks focuses more on quality and uniqueness, while the [[Luminous Empire]] focuses more on quantity and repetition.

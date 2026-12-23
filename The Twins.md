@@ -1,0 +1,1 @@
+The Twins are two neighboring islands, [[Solaris]] and [[Lunaris]]. 

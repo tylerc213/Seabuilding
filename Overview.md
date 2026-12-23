@@ -1,0 +1,1 @@
+Algyss is the altered world made by [[Yehm Thagh-Dii]] from the [[Old World]]. It largely consists of the [[Seas of Algyss]].

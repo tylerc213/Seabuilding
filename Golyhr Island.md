@@ -1,0 +1,1 @@
+Golyhr Island, often nicknamed Glory Island, is best known for its gladiatorial contests. Fighters from across the seas gather in Golyhr to test their mettle against one another. Each year, Golyhr has a grand gladiatorial tournament, where the winner is crowned the [[King of Gladiators]].

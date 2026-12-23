@@ -1,0 +1,1 @@
+The Barrier Seas exist between the Outer Sea and the the Fractured Seas, with the Boiling Sea stopping the Barrier Seas from fully encircling the Fractured Seas. The Barrier Seas house the three continents of the [[Seas of Algyss]], those being the [[Clans of Urhzin]], the [[Al'Kesh Trade Federation]], and the the [[Luminous Empire]]. It also contains [[Ostermii]].

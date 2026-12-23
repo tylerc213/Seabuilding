@@ -1,0 +1,1 @@
+Chiarkos Island is renowned across the [[Seas of Algyss]] for it's culinary expertise. Many of the greatest chefs, alchemists, and even poisoners have come from Chiarkos. Always on the look out for new and interesting ingredients, Chiarkos especially prizes unusual foods. This has led them to be particularly interested in [[Vroskint Isle]] and the [[Scorched Archipelago]].
